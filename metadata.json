@@ -1,0 +1,6 @@
+{
+  "name": "Aesthetics of Love",
+  "description": "Приложение для онлайн знакомств с умными рекомендациями, чатом, верификацией профилей и гибкими настройками.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
